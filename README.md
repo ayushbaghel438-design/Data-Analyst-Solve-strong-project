@@ -70,10 +70,20 @@ Full write-up: [`report/case_study.md`](report/case_study.md)
 
 
 | ![Excel dashboard]
+
+
 <img width="1850" height="641" alt="image" src="https://github.com/user-attachments/assets/6544f655-2479-47c3-ba48-c57c3a2e2aa0" />
 
 
+
+ ![Power BI dashboard]
+
+
+
+ 
 <img width="1359" height="750" alt="image" src="https://github.com/user-attachments/assets/20537e83-ac03-401b-9e33-14e4824a0a72" />
+
+
 
 ## How to Run
 **Python**
