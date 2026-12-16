@@ -68,6 +68,8 @@ Full write-up: [`report/case_study.md`](report/case_study.md)
 |---|---|
 | ![Excel dashboard](images/excel_dashboard.png) | ![Power BI dashboard](images/powerbi_dashboard.png) |
 
+
+| ![Excel dashboard]
 <img width="1850" height="641" alt="image" src="https://github.com/user-attachments/assets/6544f655-2479-47c3-ba48-c57c3a2e2aa0" />
 
 
